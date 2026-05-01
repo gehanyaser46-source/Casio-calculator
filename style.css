@@ -1,0 +1,78 @@
+body {
+  background: #c8e6c9; /* خلفية فاتحة شبه اللي بتيجي مع الآلة */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.calculator {
+  background: #2e2e2e;
+  padding: 15px;
+  border-radius: 15px;
+  width: 270px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+/* الشاشة */
+.screen {
+  background: #d0f0c0;
+  height: 60px;
+  font-size: 22px;
+  text-align: right;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-family: "Courier New", monospace;
+  border: 2px solid #888;
+}
+
+/* الأزرار */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+button {
+  padding: 12px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #4a4a4a;
+  color: white;
+  transition: 0.2s;
+}
+
+/* أرقام */
+button:nth-child(n+5):nth-child(-n+20) {
+  background: #616161;
+}
+
+/* عمليات */
+button:nth-child(4),
+button:nth-child(8),
+button:nth-child(12),
+button:nth-child(16) {
+  background: #ff7043;
+}
+
+/* AC */
+button:nth-child(1) {
+  background: #d32f2f;
+}
+
+/* = */
+.equal {
+  grid-column: span 4;
+  background: #ffb300;
+  color: black;
+  font-weight: bold;
+}
+
+/* hover */
+button:hover {
+  opacity: 0.8;
+}
